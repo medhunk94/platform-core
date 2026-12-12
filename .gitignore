@@ -42,3 +42,6 @@ charts/*.tgz
 # Logs
 *.log
 logs/
+
+#python
+*.aienv
